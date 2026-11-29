@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - ADS (Small Tier)
-# Generated: 2026-11-28 09:39:03 UTC (Auto-Pilot Build)
+# Generated: 2026-11-29 09:41:00 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 53366
@@ -191,7 +191,6 @@
 0x79jjyph7.com
 0xclicks.com
 0xr7ii3df.com
-0xzxwnkqdu.com
 0yfqg4qm0.com
 0yjeii25x4.com
 0yu3bxtqv.com
@@ -214,7 +213,6 @@
 1.athwartwhoafat.com
 1.ccm-trk.com
 1.ccriff5fggzexg95.cyou
-1.codesdq.com
 1.czkcwjtgn8tcf8lr.cyou
 1.duhquietly.com
 1.elv49pbe2hxqpxuu.cyou
@@ -918,7 +916,6 @@
 1k2uh20wr.com
 1kb5alcna8.com
 1kdailyprofit.co
-1kiaxb3kl.com
 1kinobig.ru
 1knhg4mmq.de
 1ko8eg0c4.com
@@ -4195,6 +4192,7 @@
 912.lazulya.com
 91284.eu.cc
 913919.eu.cc
+914trk.com
 91749.eu.cc
 917d078238.com
 918000.xyz
@@ -53372,3 +53370,5 @@ data.hairovesca.com
 data.halcyontimber.co.uk
 data.halesupplement.com
 data.happinessstudies.academy
+data.happy-radio.ch
+data.hardrock.palladiumhotelgroup.com
