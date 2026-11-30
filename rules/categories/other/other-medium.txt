@@ -1,9 +1,9 @@
 # =========================================================
 # Kavach Universal - OTHER (Medium Tier)
-# Generated: 2026-11-29 09:41:55 UTC (Auto-Pilot Build)
+# Generated: 2026-11-30 10:52:37 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
-# Total Active Domains: 2010
+# Total Active Domains: 2002
 # Cleaned: 100% Zero Duplication, Dead Domains Pruned
 # =========================================================
 0koryu0.easter.ne.jp
@@ -36,11 +36,6 @@
 944279.parkingcrew.net
 97b1c56132dfcdd90f93-0c5c8388c0a5897e648f883e2c86dc72.r54.cf5.rackcdn.com
 999ways.blogspot.co.uk
-a1.x-traceur.com
-a12.x-traceur.com
-a18.x-traceur.com
-a20.x-traceur.com
-a3.x-traceur.com
 abacusfinance.co.uk
 acbp0020171456.page.tl
 accidentadvicehelpline.co.uk
@@ -453,7 +448,6 @@ ilovecheating.com
 image.cecash.com
 image1.cecash.com
 images.host.bannerflow.com
-img001.com
 img2.sankakustatic.com
 in.joinourwebsite.com
 infra.by
@@ -516,7 +510,6 @@ livecamgirls.streamray.com
 livejasmin.com
 livewell.net
 localh0st.info
-logos.x-traceur.com
 lonelywifehookup.com
 lostartofbeingadame.com
 lp.sharelive.net
@@ -810,7 +803,6 @@ serie-vostfr.com
 serv1swork.com
 server1.extra-web.cz
 serveradobe.co.cc
-services.x-traceur.com
 settings.luckyorange.net
 setup.advancedcleaner.com
 shore-view.com

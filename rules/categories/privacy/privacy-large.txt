@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - PRIVACY (Large Tier)
-# Generated: 2026-11-29 09:41:37 UTC (Auto-Pilot Build)
+# Generated: 2026-11-30 10:52:20 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 43394
@@ -30,7 +30,6 @@
 16134024.artcollection.io
 161779.publy.co
 16ao.mathon.fr
-16i6nuuc2ej.koelewijn.nl
 18052925.im.intermiles.com
 18wosx.ru
 19035924.automated.almosafer.com
@@ -48,6 +47,7 @@
 1bpmtrvkqkj.pettoonies.com
 1bw7etm93lf.www.woodbrass.com
 1e90.pandasuite.io
+1eusy6.boxoffice.adventuretix.com
 1l-hit.mail.ru
 1oavsblobprodcus350.blob.core.windows.net
 1ps6e7sort397gy9.edge46.testandtarget.omniture.com

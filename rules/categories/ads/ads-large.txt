@@ -1,9 +1,9 @@
 # =========================================================
 # Kavach Universal - ADS (Large Tier)
-# Generated: 2026-11-29 09:41:00 UTC (Auto-Pilot Build)
+# Generated: 2026-11-30 10:51:42 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
-# Total Active Domains: 266831
+# Total Active Domains: 266828
 # Cleaned: 100% Zero Duplication, Dead Domains Pruned
 # =========================================================
 0.athwartwhoafat.com
@@ -86,7 +86,6 @@
 06evyxnibl.com
 06hkgn0jl3.com
 07.go.thermofisher.com
-07096.eu.cc
 071kk.com
 073m.com
 07634.com
@@ -700,7 +699,6 @@
 15.taboola.com
 15141.hittail.com
 151xrobgqz.com
-1528f231g21.top
 1529462937.rsc.cdn77.org
 152media.com
 1548164934.rsc.cdn77.org
@@ -724,7 +722,6 @@
 16ao.mathon.fr
 16aq.cn
 16ca862ee4.a3f1bd6bc8.com
-16i6nuuc2ej.koelewijn.nl
 16iis7i2p.de
 16mzw9gff.com
 16pr72tb5.de
@@ -855,7 +852,6 @@
 1d204d7192.ea32481d6e.com
 1d473a90d9.com
 1d7179cda7.9b82388aa0.com
-1d7e60f18a.33cd95e164.com
 1ddbsf9ac5v.vendorportal.bestseller.com
 1de.cqcounter.com
 1dft6w-ce.myshopify.com
@@ -18624,6 +18620,7 @@ analytics.creem.com
 analytics.crewly.pl
 analytics.crissilvacorretora.com.br
 analytics.crowneplaza.com
+analytics.csasecurityapp.com
 analytics.cycleworld.com
 analytics.cyrillus.be
 analytics.cyrillus.ch
