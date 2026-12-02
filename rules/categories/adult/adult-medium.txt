@@ -1,9 +1,9 @@
 # =========================================================
 # Kavach Universal - ADULT (Medium Tier)
-# Generated: 2026-12-01 18:23:37 UTC (Auto-Pilot Build)
+# Generated: 2026-12-02 23:39:15 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
-# Total Active Domains: 93951
+# Total Active Domains: 93949
 # Cleaned: 100% Zero Duplication, Dead Domains Pruned
 # =========================================================
 0.athwartwhoafat.com
@@ -88,7 +88,6 @@
 1.lift.openhorse.me
 1.maturequart.com
 1.nenyda.com
-1.ofsnetwork.com
 1.softlypacesock.com
 10.xporno.online
 100-ledowe-solary-pl.com
@@ -1013,7 +1012,6 @@
 3p-geo.yahoo.com
 3p-udc.yahoo.com
 3p3x.adj.st
-3porn.co
 3pornhere.com
 3pornstarmovies.com
 3pornvids.net
