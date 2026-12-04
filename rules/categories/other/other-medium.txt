@@ -1,9 +1,9 @@
 # =========================================================
 # Kavach Universal - OTHER (Medium Tier)
-# Generated: 2026-12-02 23:39:47 UTC (Auto-Pilot Build)
+# Generated: 2026-12-04 02:44:27 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
-# Total Active Domains: 2002
+# Total Active Domains: 2006
 # Cleaned: 100% Zero Duplication, Dead Domains Pruned
 # =========================================================
 0koryu0.easter.ne.jp
@@ -301,7 +301,10 @@ domainfwd.com
 donttbeevils.de
 dotzup.com
 dowdenphotography.com
+down.feiyang163.com
 down1oads.com
+down2.feiyang163.com
+down3.feiyang163.com
 download.56.com
 download.cdn.sharelive.net
 download.grandcloud.cn
@@ -599,6 +602,7 @@ nmapquest.com
 nmq.zxnexus.com
 notrecommended.co.uk
 npcdn1.now.sh
+nryb.com
 ns1.the-sinner.net
 ns1.vicp.net
 ns2.vicp.net
