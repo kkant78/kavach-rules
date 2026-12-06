@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - ADS (Small Tier)
-# Generated: 2026-12-05 09:59:49 UTC (Auto-Pilot Build)
+# Generated: 2026-12-06 09:42:29 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 53146
@@ -311,7 +311,6 @@
 1187531871.rsc.cdn77.org
 1188.api.swrve.com
 1188.content.swrve.com
-119dbc9238.com
 11b6n4ty2x3.taxliencode.com
 11fkkw8h3i.com
 11g1ip22h.de
@@ -53152,3 +53151,4 @@ data.ewozki.eu
 data.ewpass.com.br
 data.excelyfinanzas.com
 data.exchangebravo.adobesandbox.com
+data.exclusivas.bancoppel.com
