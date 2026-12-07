@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - ADS (Medium Tier)
-# Generated: 2026-12-06 09:42:29 UTC (Auto-Pilot Build)
+# Generated: 2026-12-07 10:48:40 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 159440
@@ -213,7 +213,6 @@
 1.athwartwhoafat.com
 1.ccm-trk.com
 1.ccriff5fggzexg95.cyou
-1.codesdq.com
 1.czkcwjtgn8tcf8lr.cyou
 1.duhquietly.com
 1.elv49pbe2hxqpxuu.cyou
@@ -4805,6 +4804,7 @@ a.frezeporn.site
 a.fucker.com
 a.fwsso.com
 a.fxnetworks.com
+a.gdfsnt.com
 a.gemen.site
 a.getcopyskills.com
 a.getflowbox.com

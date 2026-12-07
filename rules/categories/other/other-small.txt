@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - OTHER (Small Tier)
-# Generated: 2026-12-06 09:43:24 UTC (Auto-Pilot Build)
+# Generated: 2026-12-07 10:49:29 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 2007
@@ -795,7 +795,6 @@ searchtoexplore.com
 secure-processingcenter.com
 secure.cardtransaction.com
 securemypc.co.uk
-securetrk1.com
 seekinstantly.com
 seethisinaction.com
 sendfwd.com
@@ -959,6 +958,7 @@ top.artcomix.com
 top50.co.uk
 topqualitylink.com
 torgi.kz
+toroadvertisingmedia.com
 tossm.com
 totemcash.com
 totszentmarton.hu
