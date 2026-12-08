@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - ADS (Large Tier)
-# Generated: 2026-12-07 10:48:40 UTC (Auto-Pilot Build)
+# Generated: 2026-12-08 12:39:34 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 265734
@@ -172,7 +172,6 @@
 0qry58i9es.com
 0qs656.lampyswiatlo.pl
 0qxfxqif0.com
-0s1wclct6.com
 0s5qb3rfz.com
 0sbm.consobaby.co.uk
 0sntp7dnrr.com
@@ -213,6 +212,7 @@
 1.athwartwhoafat.com
 1.ccm-trk.com
 1.ccriff5fggzexg95.cyou
+1.codesdq.com
 1.czkcwjtgn8tcf8lr.cyou
 1.duhquietly.com
 1.elv49pbe2hxqpxuu.cyou
@@ -237,7 +237,6 @@
 1.w41fttvhkpti2e42mtvv.cyou
 1.weiheshidai.com
 1.xilu.com
-1.yac8.net
 1.yuexw.com
 1.yxzw.com.cn
 1.zou114.com
@@ -914,6 +913,7 @@
 1m5bj2707.com
 1m72cfole.de
 1man1jar.org
+1man2needles.com
 1market.com
 1mb71rr5oo.com
 1mj3pf.obihiro-mensesthe.com
