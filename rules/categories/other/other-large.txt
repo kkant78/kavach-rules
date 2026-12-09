@@ -1,9 +1,9 @@
 # =========================================================
 # Kavach Universal - OTHER (Large Tier)
-# Generated: 2026-12-08 12:40:32 UTC (Auto-Pilot Build)
+# Generated: 2026-12-09 14:00:01 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
-# Total Active Domains: 2007
+# Total Active Domains: 2005
 # Cleaned: 100% Zero Duplication, Dead Domains Pruned
 # =========================================================
 0koryu0.easter.ne.jp
@@ -216,7 +216,6 @@ cleansearch.net
 cleansite.us
 cleansofts.com
 cleanuninstall.com
-click.adimmix.com
 click.clktraker.com
 click.dealshark.com
 click.kidslivesafe.com
@@ -897,7 +896,6 @@ srcips.com
 srv.sayyac.net
 srv2trking.com
 ss-01.com
-st1.ifbyphone.com
 stamplive.com
 startnow.com
 stat.cncenter.cz
