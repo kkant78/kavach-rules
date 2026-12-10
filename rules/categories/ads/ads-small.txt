@@ -1,9 +1,9 @@
 # =========================================================
 # Kavach Universal - ADS (Small Tier)
-# Generated: 2026-12-09 13:59:05 UTC (Auto-Pilot Build)
+# Generated: 2026-12-10 16:12:09 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
-# Total Active Domains: 54561
+# Total Active Domains: 54560
 # Cleaned: 100% Zero Duplication, Dead Domains Pruned
 # =========================================================
 0.athwartwhoafat.com
@@ -76,7 +76,6 @@
 05867500b2.7a28c1843f.com
 05b9daf35c.com
 05e76a16b8.5e3d5f480f.com
-0620cd13.supcenter.berlin
 063rpyn37z.com
 064kk.com
 066b0fa5eb.64980aaffd.com
@@ -134,7 +133,6 @@
 0ebf3cfe.doreenfroehlich.com
 0elq99i0w.com
 0etmx4b4o.com
-0euzbu.xumixenikeze.info
 0f85bcb09c.97f477047f.com
 0fa6d5f434.com
 0fs3mb0hh7.com
@@ -204,7 +202,6 @@
 1.1010pic.com
 1.11130.com.cn
 1.11467.com
-1.114central.com
 1.201980.com
 1.5000yan.com
 1.51dongshi.com
@@ -54567,3 +54564,5 @@ data.loyalty.spirit-airlines.com
 data.loyalty.timhortons.ca
 data.lozan-sa.com
 data.lp.creditacceptance.com
+data.lp.eurobet.it
+data.lsp.pl
