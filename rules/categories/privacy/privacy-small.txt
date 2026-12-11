@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - PRIVACY (Small Tier)
-# Generated: 2026-12-10 16:12:43 UTC (Auto-Pilot Build)
+# Generated: 2026-12-11 17:26:15 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 8678
@@ -97,7 +97,6 @@
 5173.pandasuite.io
 52d8.pandasuite.io
 5363316.marketing.numi.com
-5363316.trackerinfo.southbeachdiet.com
 581b.pandasuite.io
 5e00.pandasuite.io
 5fm.985fm.ca
@@ -147,7 +146,6 @@
 9786.pandasuite.io
 9857064.hello.spriggy.com.au
 9857064.notice.spriggy.com.au
-9955951.pillar.app
 9984342.reddoorz.in
 9b55.pandasuite.io
 9b5gjkrnw71r.it.themoneytizer.com
@@ -8684,3 +8682,5 @@ cimage.adobe.com
 cimarketingforms.aig.com
 cimarketingforms.cimarketing.aig.com
 cincinnati-content.cresa.com
+cinemabonus.com
+cinemafair.com

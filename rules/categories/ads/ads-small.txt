@@ -1,6 +1,6 @@
 # =========================================================
 # Kavach Universal - ADS (Small Tier)
-# Generated: 2026-12-10 16:12:09 UTC (Auto-Pilot Build)
+# Generated: 2026-12-11 17:25:39 UTC (Auto-Pilot Build)
 # Developer: Kamal Kant (kkantsoftware@gmail.com)
 # © 2026 Kamal Kant. All rights reserved.
 # Total Active Domains: 54560
@@ -75,7 +75,6 @@
 055479b29b.9a57160d5c.com
 05867500b2.7a28c1843f.com
 05b9daf35c.com
-05e76a16b8.5e3d5f480f.com
 063rpyn37z.com
 064kk.com
 066b0fa5eb.64980aaffd.com
@@ -212,6 +211,7 @@
 1.athwartwhoafat.com
 1.ccm-trk.com
 1.ccriff5fggzexg95.cyou
+1.codesdq.com
 1.czkcwjtgn8tcf8lr.cyou
 1.duhquietly.com
 1.elv49pbe2hxqpxuu.cyou
@@ -269,7 +269,6 @@
 102.122.2o7.net
 1024mzs.pw
 1025default.cadriamarketing.com
-102912910.quest
 102928820sma0t39.beer
 103092804.com
 103532.hittail.com
@@ -826,7 +825,6 @@
 1bva.sg.fr
 1bw7etm93lf.www.woodbrass.com
 1bx3a4s2.xyz
-1c0ec60324.e7d783f480.com
 1c46639b8d.aff15e203a.com
 1ca.cqcounter.com
 1ca6e3e357.a8ca394de0.com
@@ -19147,6 +19145,7 @@ analytics.fabricators.ltd
 analytics.facebook.com
 analytics.faceitanalytics.com
 analytics.faceless-reels.io
+analytics.falais.com
 analytics.fam.ir
 analytics.familywoodfloors.com
 analytics.fandmstatebank.com
@@ -54566,3 +54565,4 @@ data.lozan-sa.com
 data.lp.creditacceptance.com
 data.lp.eurobet.it
 data.lsp.pl
+data.ltimindtree-mkt.adobesandbox.com
